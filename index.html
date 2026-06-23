@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Ever North Property Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgb(0 0 0 / 38%), rgb(0 0 0 / 38%)), url(./images/About-banner.jpg);
+            background-size: cover;
+            background-position: center;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-text {
+            text-align: center;
+        }
+        .hero-text h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-text p {
+            font-size: 1.25rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            max-width: 74%;
+            margin: 0 auto 40px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(0deg, rgb(143, 115, 52) 0%, rgb(183, 161, 112) 100%);
+            color: #ffffff;
+            padding: 10px 35px;
+            text-decoration: none;
+            border-radius: 2px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            font-size: 18px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Company Story Section */
+        .company-story {
+            background: #faf8f3;
+            padding: 100px 0;
+        }
+        .why-choose .section-title {
+            text-align: start;
+            line-height: normal;
+            margin-bottom: 25px;
+        }
+        .company-story .section-title {
+            margin-bottom: 10px;
+            line-height: normal;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+        }
+
+        .story-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            align-items: center;
+            margin-top: 50px;
+        }
+        .story-img {
+            height: 100%;
+        }
+        .story-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .story-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            max-width: 80%;
+            margin: auto;
+            text-align: center;
+        }
+
+        .story-stats {
+            display: grid;
+            gap: 20px;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #b7a170;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #666;
+        }
+
+
+        /* Core Values Section */
+        .core-values {
+            padding: 100px 0;
+        }
+        .core-values .section-title {
+            margin-bottom: 40px;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .value-card {
+            background: #d4af3724;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 1px solid #bfab76;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #d4af37;
+        }
+
+        .value-title {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+            color: #1a1a1a;
+        }
+
+        .value-text {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Why Choose Us Section */
+        .why-choose {
+            padding: 100px 0;
+        }
+
+        .choose-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .choose-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .check-icon {
+            color: #d4af37;
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+
+        /* Statistics Section */
+        .statistics {
+            background: url('./images/short-banner01.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            position: relative;
+        }
+        .statistics::before{
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+        }
+        .statistics .container{
+            position: relative;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-box {
+            padding: 30px;
+        }
+
+        .stat-box .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #d4af37;
+            margin-bottom: 5px;
+        }
+
+        .stat-box .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            color: white;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(rgb(177 153 105 / 67%), rgba(0, 0, 0, 0.8)), url(./images/cta-bg.jpg);
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .cta-section::after {
+            position: absolute;
+            content: '';
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(-180deg, #2c2c2c00, #2c2c2c);
+        }
+        .cta-section .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-text {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 12px 35px;
+            text-decoration: none;
+            border-radius: 3px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(0deg, rgb(143, 115, 52) 0%, rgb(183, 161, 112) 100%);
+            color: #fff;
+        }
+        .cta-buttons .btn-secondary {
+            background: #000;
+            color: white;
+            border: none;
+        }
+
+        .btn-primary:hover, .btn-secondary:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content, .story-content, .choose-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .cards-container, .values-grid, .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./images/Header.png" alt="Header">
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>About Ever North Property Management</h1>
+                        <p>Delivering trusted property management solutions with innovation, transparency, and long-term value.</p>
+                        <a href="#contact" class="cta-button">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <img src="./images/About-Section.png" alt="">
+        </section>
+        <!-- Why Choose Us Section -->
+        <section class="why-choose">
+            <div class="container">
+                <div class="choose-content">
+                    <div class="choose-image">
+                        <img src="./images/Modern-image.jpg" alt="Modern Building">
+                    </div>
+                    <div class="choose-features">
+                        <h2 class="section-title">Why Property Owners Choose Ever North</h2>
+                        <ul class="checklist">
+                            <li><span class="check-icon">✓</span> Experienced property professionals</li>
+                            <li><span class="check-icon">✓</span> 24/7 responsive support</li>
+                            <li><span class="check-icon">✓</span> Tenant screening process</li>
+                            <li><span class="check-icon">✓</span> Property maintenance coordination</li>
+                            <li><span class="check-icon">✓</span> Financial reporting transparency</li>
+                            <li><span class="check-icon">✓</span> Maximized rental value</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Company Story Section -->
+        <section class="company-story">
+            <div class="container">
+                <h2 class="section-title">Who We Are</h2>
+                <div class="story-text">
+                <p>Ever North Property Management was founded with a vision to simplify property ownership and deliver exceptional experiences for both owners and tenants. Our team focuses on transparency, reliability, and modern management solutions that maximize property value and customer satisfaction.</p>
+                </div>
+                <div class="story-content">
+                    <div class="story-img">
+                        <img src="./images/who-we-are.jpg" alt="Who We Are">
+                    </div>
+                    <div class="story-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Managed Properties</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Section -->
+        <section class="core-values">
+            <div class="container">
+                <h2 class="section-title">Our Core Values</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">🔍</div>
+                        <h3 class="value-title">Transparency</h3>
+                        <p class="value-text">Clear communication and honest service.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🛡️</div>
+                        <h3 class="value-title">Reliability</h3>
+                        <p class="value-text">Consistent management and support.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">⭐</div>
+                        <h3 class="value-title">Excellence</h3>
+                        <p class="value-text">High standards in every property we manage.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h3 class="value-title">Innovation</h3>
+                        <p class="value-text">Modern solutions for modern property needs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="statistics">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Properties Managed</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support Available</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <img src="./images/Testimonial.png" alt="">
+        </section>
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2 class="cta-title">Ready to Simplify Property Management?</h2>
+                <p class="cta-text">Let Ever North handle your property with professionalism, care, and expertise.</p>
+                <div class="cta-buttons">
+                    <a href="#get-started" class="btn-primary">Get Started</a>
+                    <a href="#contact" class="btn-secondary">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="./images/Footer.png" alt="Footer">
+    </footer>
+</body>
+</html>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Ever North Property Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero-contact {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('./images/contact_ban.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-contact .hero-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-contact .hero-content h1 {
+            font-size: 3rem;
+            line-height: normal;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-contact .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* Contact Form Section */
+        .contact-form-section {
+            padding: 100px 0;
+            background: #faf8f3;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+        }
+
+        .contact-form-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #1a1a1a;
+            font-size: 15px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e1e1e1;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #d4af37;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: #d4af37;
+            color: #000;
+             background: linear-gradient(0deg, rgb(143, 115, 52) 0%, rgb(183, 161, 112) 100%);
+            color: #fff;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Contact Info Section */
+        .contact-info {
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 30px;
+        }
+
+        .info-icon {
+            font-size: 2rem;
+            color: #d4af37;
+            margin-right: 20px;
+            min-width: 40px;
+        }
+
+        .info-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .info-content p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .info-content p a {
+            color: #b8a070;
+            text-decoration: none;
+        }
+        .info-content p a:hover {
+            color: #b8941f;
+        }
+
+        /* Office Locations Section */
+        .office-locations {
+            padding: 100px 0;
+        }
+
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .location-card {
+            background: #faf8f3a3;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 1px solid #f5efe1;
+        }
+
+        .location-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .location-icon {
+            font-size: 3rem;
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+
+        .location-title {
+            font-size: 1.5rem;
+            line-height: normal;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .location-address {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .location-phone {
+            color: #b8a070;
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 100px 0;
+            position: relative;
+        }
+        .faq-section::before {
+            position: absolute;
+            content: '';
+            max-width: 1220px;
+            margin: auto;
+            left: 50%;
+            top: 0;
+            height: 2px;
+            background: #b8a070;
+            width: 100%;
+            transform: translate(-50%, -50%);
+        }
+
+        .faq-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .faq-image-container{
+            height: 100%;
+        }
+
+        .faq-image {
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            object-fit: cover;
+        }
+
+        .faq-content {
+            max-width: none;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 12px 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: #1a1a1a;
+            transition: background-color 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background-color: #f8f9fa;
+        }
+
+        .faq-toggle {
+            font-size: 1.5rem;
+            color: #b69e6e;
+        }
+
+        .faq-answer {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 25px;
+            max-height: 500px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 991px) {
+            .locations-grid {
+                gap: 20px;
+            }
+            .faq-section::before {
+                width: 92%;
+            }
+            .office-locations .section-title {
+                font-size: 2rem;
+                margin-bottom: 25px;
+            }
+            .faq-section {
+                padding: 60px 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .contact-form-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .locations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form, .contact-info {
+                padding: 30px;
+            }
+
+            .faq-container {
+                grid-template-columns: 1fr;
+            }
+            .contact-info .info-item{
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+            }
+            .contact-info .info-item .info-icon{
+                margin: auto;
+            }
+            .hero-contact .hero-content h1{
+                font-size: 2.5rem;
+            }
+            .contact-form-section{
+                padding: 60px 0px;
+            }
+            .contact-form-section .section-title {
+                font-size: 2rem;
+                margin-bottom: 25px;
+            }
+            .office-locations{
+                padding: 60px 0;
+            }
+            .faq-section .section-title {
+                font-size: 2rem;
+                line-height: normal;
+                margin-bottom: 35px;
+            }
+        }
+        @media (max-width: 575px) {
+            .hero-contact .hero-content h1{
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- <header>
+        <img src="./images/Header.png" alt="Header">
+    </header> -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-contact">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Contact Ever North Property Management</h1>
+                    <p>Get in touch with our expert team for all your property management needs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-form-container">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="property-management">Property Management Services</option>
+                                    <option value="tenant-support">Tenant Support</option>
+                                    <option value="maintenance">Maintenance Request</option>
+                                    <option value="general-inquiry">General Inquiry</option>
+                                    <option value="partnership">Partnership Opportunities</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon"><img src="./images/Cal.png" alt="Phone"></div>
+                            <div class="info-content">
+                                <h3>Phone</h3>
+                                <p>Main Office: <a href="tel:5551234567">(555) 123-4567</a><br>
+                                Emergency: <a href="tel:5559876543">(555) 987-6543</a><br>
+                                Toll-Free: <a href="tel:1800EVERNTH">1-800-EVER-NTH</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><img src="./images/Mail_i.png" alt="Email"></div>
+                            <div class="info-content">
+                                <h3>Email</h3>
+                                <p>General: <a href="mailto:info@evernorthpm.com">info@evernorthpm.com</a><br>
+                                Support: <a href="mailto:support@evernorthpm.com">support@evernorthpm.com</a><br>
+                                Emergency: <a href="mailto:emergency@evernorthpm.com">emergency@evernorthpm.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><img src="./images/Clock_.png" alt="Clock"></div>
+                            <div class="info-content">
+                                <h3>Business Hours</h3>
+                                <p>Monday - Friday: 8:00 AM - 6:00 PM<br>
+                                Saturday: 9:00 AM - 4:00 PM<br>
+                                Sunday: Closed<br>
+                                Emergency: 24/7 Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Office Locations Section -->
+        <section class="office-locations">
+            <div class="container">
+                <h2 class="section-title">Our Office Locations</h2>
+                <div class="locations-grid">
+                    <div class="location-card">
+                        <div class="location-icon">🏢</div>
+                        <h3 class="location-title">North Office</h3>
+                        <p class="location-address">1234 Property Lane<br>Suite 500<br>North City, NC 27513</p>
+                        <a href="tel:(555) 123-4567" class="location-phone">(555) 123-4567</a>
+                        <p class="location-hours">Mon-Fri: 8AM-6PM</p>
+                    </div>
+                    <div class="location-card">
+                        <div class="location-icon">🏢</div>
+                        <h3 class="location-title">South Office</h3>
+                        <p class="location-address">5678 Management Blvd<br>Suite 200<br>South City, SC 29201</p>
+                        <a href="tel:(555) 234-5678" class="location-phone">(555) 234-5678</a>
+                        <p class="location-hours">Mon-Fri: 9AM-5PM</p>
+                    </div>
+                    <div class="location-card">
+                        <div class="location-icon">🏢</div>
+                        <h3 class="location-title">East Office</h3>
+                        <p class="location-address">9012 Realty Drive<br>Suite 100<br>East Town, GA 30309</p>
+                        <a href="tel:(555) 345-6789" class="location-phone">(555) 345-6789</a>
+                        <p class="location-hours">Mon-Fri: 8AM-6PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-image-container">
+                        <img src="./images/who-we-are.jpg" alt="FAQ" class="faq-image">
+                    </div>
+                    <div class="faq-content">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How does EverNorth decide which renovations are worth doing?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            We start every project by understanding your goal, whether that is maximizing sale price, increasing rental income, or improving long-term asset value. From there, we recommend upgrades based on what will deliver the strongest return for your specific property and market. We will never push renovations that do not make financial sense for you.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How long does a typical renovation take?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Timelines vary depending on the scope of work. A focused upgrade such as a kitchen or bathroom renovation typically takes two to four weeks. A full property renovation can take six to twelve weeks. We provide a clear timeline before work begins and communicate proactively if anything changes along the way.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do you handle permits and approvals?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Yes. For renovations that require permits or local authority approvals, we manage the entire process on your behalf. We know the requirements across Canadian jurisdictions and make sure all work is compliant, documented, and signed off correctly.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How is the renovation budget managed?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            We provide a detailed cost breakdown before any work begins so you know exactly what you are paying for. Throughout the project, we track spending transparently and flag any changes before they happen. There are no surprise invoices at the end, just clear, honest budgeting from start to finish.
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- <footer>
+        <img src="./images/Footer.png" alt="Footer">
+    </footer> -->
+
+    <script>
+        // FAQ Toggle Functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const toggle = question.querySelector('.faq-toggle');
+                
+                // Close other FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem) {
+                        item.classList.remove('active');
+                        item.querySelector('.faq-toggle').textContent = '+';
+                    }
+                });
+                
+                // Toggle current FAQ item
+                faqItem.classList.toggle('active');
+                toggle.textContent = faqItem.classList.contains('active') ? '-' : '+';
+            });
+        });
+    </script>
+</body>
+</html>

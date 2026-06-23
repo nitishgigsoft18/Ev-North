@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Ever North Property Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgb(0 0 0 / 38%), rgb(0 0 0 / 38%)), url(./images/About-banner.jpg);
+            background-size: cover;
+            background-position: center;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .eyebrow {
+            display: inline-block;
+            background: rgba(255,255,255,0.4);
+            border: 1px solid rgba(255,255,255,0.15);
+            padding: 10px 18px;
+            border-radius: 999px;
+            font-size: 14px;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-text {
+            text-align: center;
+        }
+        .hero-text h1 {
+            font-size: 3rem;
+            line-height: normal;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-text p {
+            font-size: 1.25rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            max-width: 64%;
+            margin: 0 auto 40px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(0deg, rgb(143, 115, 52) 0%, rgb(183, 161, 112) 100%);
+            color: #ffffff;
+            padding: 10px 35px;
+            text-decoration: none;
+            border-radius: 2px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            font-size: 18px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Company Story Section */
+        .company-story {
+            background: #faf8f3;
+            padding: 100px 0;
+        }
+        .company-story .section-title {
+            margin-bottom: 10px;
+            line-height: normal;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+        }
+
+        .story-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            align-items: center;
+            margin-top: 50px;
+        }
+        .story-img {
+            height: 100%;
+        }
+        .story-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .story-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            max-width: 80%;
+            margin: auto;
+            text-align: center;
+        }
+
+        .story-stats {
+            display: grid;
+            gap: 20px;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #b7a170;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #666;
+        }
+
+
+        /* Core Values Section */
+        .core-values {
+            padding: 100px 0;
+            position: relative;
+        }
+        .core-values::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 100%;
+            max-width: 1220px;
+            height: 2px;
+            background-color: #b7a170;
+            transform: translate(-50%,-50%);
+            border-radius: 10px;
+        }
+        .core-values .section-title {
+            margin-bottom: 10px;
+        }
+
+        .core-para{
+            text-align: center;
+            margin: auto;
+            max-width: 60%;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 40px;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .value-card {
+            background: #faf8f3;
+            padding: 30px 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 1px solid #bfab7640;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+        .value-icon img {
+            width: 64px;
+        }
+        .value-icon {
+            margin-bottom: 15px;
+
+        }
+
+        .value-title {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+            color: #1a1a1a;
+        }
+
+        .value-text {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Mission Vision Section */
+        .mission-vision {
+            padding: 100px 0;
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .card-icon img {
+            width: 80px;
+        }
+
+        .mission-card, .vision-card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            border-top: 4px solid #d4af37;
+        }
+
+        .card-icon {
+            /* font-size: 3rem; */
+            margin-bottom: 15px;
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .card-text {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Why Choose Us Section */
+        .why-choose {
+            padding: 100px 0;
+        }
+
+        .why-choose .section-title {
+            text-align: start;
+            line-height: normal;
+            margin-bottom: 20px;
+        }
+
+        .choose-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .choose-image {
+            height: 100%;
+        }
+        .choose-image img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .why-choose .choose-features p{
+            margin-bottom: 20px;
+        }
+
+        .choose-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .checklist {
+            list-style: none;
+        }
+
+        .checklist li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .check-icon {
+            color: #d4af37;
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+
+        /* Statistics Section */
+        .statistics {
+            background: url('./images/Property-Ownership.jpg');
+            background-size: cover;
+            /* background-position: center; */
+            color: white;
+            padding: 100px 0;
+            position: relative;
+        }
+        .statistics::before{
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+        }
+        .statistics .container{
+            position: relative;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 50px;
+            align-items: center;
+        }
+
+        .stat-box {
+            padding: 10px;
+        }
+        .stat-box.image-box{
+            height: 520px;
+        }
+
+        .stat-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .stat-box .stat-number {
+            font-size: 2.5rem;
+            line-height: normal;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .stat-box .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(rgb(177 153 105 / 67%), rgba(0, 0, 0, 0.8)), url(./images/cta-bg.jpg);
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .cta-section::after {
+            position: absolute;
+            content: '';
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(-180deg, #2c2c2c00, #2c2c2c);
+        }
+        .cta-section .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-title {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-text {
+            font-size: 1.2rem;
+            line-height: normal;
+            opacity: 0.9;
+            max-width: 60%;
+            margin: 0 auto 40px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .cta-last {
+            font-size: 1rem;
+            opacity: 0.9;
+            text-align: center;
+            margin: 20px 0 0;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 3px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(0deg, rgb(143, 115, 52) 0%, rgb(183, 161, 112) 100%);
+            color: #fff;
+        }
+        .cta-buttons .btn-secondary {
+            background: #000;
+            color: white;
+            border: none;
+        }
+
+        .btn-primary:hover, .btn-secondary:hover {
+            transform: translateY(-2px);
+        }
+
+
+        .about-wrapper{
+            width:100%;
+            max-width:1260px;
+            margin:auto;
+            padding: 0 20px;
+        }
+
+        .about-section{
+            display:flex;
+            align-items:center;
+            gap:70px;
+            margin-bottom:120px;
+        }
+
+        .about-section.reverse{
+            flex-direction:row-reverse;
+        }
+
+        .about-image{
+            flex:1;
+            position:relative;
+        }
+
+        .about-image img{
+            width:100%;
+            height:520px;
+            object-fit:cover;
+            border-radius:28px;
+            box-shadow:0 20px 50px rgba(15,23,42,0.12);
+        }
+
+        .about-content{
+            flex:1;
+        }
+
+        .about-tag{
+            display:inline-block;
+            background: #dfbe831c;
+            color: #b8a070;
+            padding:10px 18px;
+            border-radius:999px;
+            font-size:14px;
+            font-weight:600;
+            margin-bottom:22px;
+        }
+
+        .about-content h2{
+            font-size:2.5rem;
+            line-height:1.2;
+            margin-bottom:28px;
+            color:#0f172a;
+            font-weight:700;
+        }
+
+        .about-content p{
+            font-size:17px;
+            color:#475569;
+            margin-bottom:18px;
+        }
+
+        .highlight-box{
+            background:#f8fafc;
+            border-left:4px solid #0f172a;
+            padding:22px;
+            border-radius:16px;
+            margin-top:30px;
+        }
+
+        .highlight-box p{
+            margin:0;
+            font-weight:500;
+            color:#1e293b;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:992px){
+
+            .about-section,
+            .about-section.reverse{
+            flex-direction:column;
+            gap:40px;
+            }
+
+            .about-content h2{
+            font-size:38px;
+            }
+
+            .about-image img{
+            height:420px;
+            }
+        }
+
+        @media(max-width:768px){
+            .hero-content, .story-content, .choose-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .cards-container, .values-grid, .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .about-wrapper{
+            padding:60px 20px;
+            }
+
+            .about-section{
+            margin-bottom:80px;
+            }
+
+            .about-content h2{
+            font-size:32px;
+            }
+
+            .about-content p{
+            font-size:16px;
+            }
+
+            .about-image img{
+            height:320px;
+            border-radius:22px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./images/Header.png" alt="Header">
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="eyebrow">ABOUT EVERNORTH</span>
+                        <h1>We Don't Just Manage Properties.<br /> We Champion Them</h1>
+                        <p>EverNorth was built for one reason: to give Canadian property owners a team they can genuinely rely on. A team that cares about performance, presentation, and long-term results as much as they do.
+</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose">
+            <div class="container">
+                <div class="choose-content">
+                    <div class="choose-image">
+                        <img src="./images/Canadian-real-estate.jpg" alt="Modern Building">
+                    </div>
+                    <div class="choose-features">
+                        <h2 class="section-title">How EverNorth Began</h2>
+                        <p>
+                           When Marcus Reid first began investing in Canadian real estate, he noticed a frustrating gap in the market. There were contractors, cleaners, staging companies, and rental managers. But there was no single team that handled everything well. No team that operated with the professionalism, communication, and care that premium properties actually deserve.
+                        </p>
+                        <p>
+                            Every renovation seemed disconnected from long-term maintenance. Every staging project focused on appearance while overlooking the guest experience. Property owners were left coordinating multiple vendors, chasing updates, and managing avoidable stress themselves.
+                        </p>
+                        <p>Marcus experienced it firsthand.</p>
+                        <p>
+                            Instead of focusing on growing his portfolio, he was spending his time managing inconsistencies, fixing mistakes, and trying to find people he could genuinely trust. So in 2018, he built the solution he always wished existed.
+                        </p>
+                        <p>
+                            EverNorth was founded with a clear mission: to create Canada’s most reliable, end-to-end property support company. One that thinks like an investor, operates with precision, and treats every property like its own.
+                        </p>
+                        <p>
+                            Today, EverNorth proudly supports homeowners, landlords, investors, luxury property owners, and NRIs across Canada with the same uncompromising standards the company was built on from day one.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <!-- Statistics Section -->
+        <section class="statistics">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box image-box">
+                        <img src="./images/Ownership-Trust2.jpg" alt="">
+                    </div>
+                    <div class="stat-box">
+                        <h2 class="stat-number">Property Ownership Requires Trust; We Take That Seriously</h2>
+                        <p class="stat-label">When someone manages your property, they are managing far more than a building. They are managing timelines, investments, guest experiences, resale potential, and the small details that directly affect how a property performs over time. That responsibility is not something we take lightly.
+                        <p class="stat-label">
+                        At EverNorth, trust is built through consistency, showing up when we say we will, communicating clearly, delivering quality work, and treating every property with genuine care and professionalism. Because property ownership becomes significantly easier when you know the right people are handling the details properly.</p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision Section -->
+        <section class="mission-vision">
+            <div class="container">
+                <div class="mission-head">
+                    <h2 class="section-title">What Drives Us Every Day</h2>
+                </div>
+                <div class="cards-container">
+                    <div class="mission-card">
+                        <div class="card-icon"><img src="./images/mission2.png" alt="Mission"></div>
+                        <h3 class="card-title">Our Mission</h3>
+                        <p class="card-text">To help Canadian property owners maximize the value, performance, and presentation of their properties through reliable, professional, and personalized real estate support services that make ownership simpler and more rewarding.</p>
+                    </div>
+                    <div class="vision-card">
+                        <div class="card-icon"><img src="./images/vission-new.png" alt="Vision"></div>
+                        <h3 class="card-title">Our Vision</h3>
+                        <p class="card-text">To become Canada’s most trusted name in end-to-end property care by raising the standard of what property owners should expect from the people managing their investments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Section -->
+        <section class="core-values">
+            <div class="container">
+                <h2 class="section-title">The Principles We Work By</h2>
+                <p class="core-para">These are not just statements written for a website. They are standards we hold ourselves to on every project, for every client, without exception.</p>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon"><img src="./images/transparency.png" alt="Transparency"></div>
+                        <h3 class="value-title">Transparency</h3>
+                        <p class="value-text">No hidden costs. No vague communication. No unnecessary confusion. You should always know what is happening with your property, why decisions are being made, and what the process looks like from start to finish. Clear communication builds confidence, and confidence builds long-term relationships.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><img src="./images/reliability.png" alt="Reliability"></div>
+                        <h3 class="value-title">Reliability</h3>
+                        <p class="value-text">We show up. We follow through. We do what we say we will do. In an industry where reliability is often treated like a bonus, we believe it should be the baseline.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><img src="./images/high-quality.png" alt="High Quality"></div>
+                        <h3 class="value-title">Quality Workmanship</h3>
+                        <p class="value-text">Good enough has never been our standard. Every repair, renovation, staging project, and guest-ready detail is approached with care because long-term property value depends on the quality of work being done today.</p>
+                    </div>
+                    <!-- <div class="value-card">
+                        <div class="value-icon"><img src="./images/life-care.png" alt="Life Care"></div>
+                        <h3 class="value-title">Attention to Detail</h3>
+                        <p class="value-text">The difference between an average property and a memorable one is usually found in the details. The things most people overlook are often the things buyers, tenants, and guests remember most. We pay attention to them intentionally.</p>
+                    </div> -->
+                    <div class="value-card">
+                        <div class="value-icon"><img src="./images/life-care.png" alt="Life Care"></div>
+                        <h3 class="value-title">Long-Term Relationships</h3>
+                        <p class="value-text">We are not interested in being the company you call once. We aim to become the trusted property partner you rely on consistently, the team you contact first, recommend confidently, and continue working with for years.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <div class="about-wrapper">
+
+        <!-- SECTION 1 -->
+        <section class="about-section">
+
+            <!-- LEFT IMAGE -->
+            <div class="about-image">
+            <img src="./images/who-we-are.jpg" alt="EverNorth Team">
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="about-content">
+
+            <span class="about-tag">OUR TEAM</span>
+
+            <h2>The People Behind the Properties</h2>
+
+            <p>EverNorth’s strength comes from the people behind the work. Our team includes property specialists, renovation professionals, staging experts, and guest experience managers who bring practical expertise and genuine care to every project.</p>
+
+            <p>We are local. We are experienced. And we are deeply invested in delivering outcomes that matter.</p>
+
+            <div class="highlight-box">
+                <p>Because great property support is never just operational. It is personal.</p>
+            </div>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 2 -->
+        <section class="about-section reverse">
+
+            <!-- RIGHT IMAGE -->
+            <div class="about-image">
+            <img src="./images/Ownership-Trust.jpg" alt="Property Management">
+            </div>
+
+            <!-- LEFT CONTENT -->
+            <div class="about-content">
+
+            <span class="about-tag">CLIENT TRUST</span>
+
+            <h2>Why Clients Continue Working With EverNorth</h2>
+
+            <p>Most clients initially come to us for one service. They stay because they realize how much easier property ownership becomes when the right people are managing the details.</p>
+
+            <p>We become the team they trust before problems become expensive. The people they rely on for presentation decisions, property improvements, and dependable on-ground support.</p>
+
+            <div class="highlight-box">
+                <p>Especially for overseas owners, that trust matters deeply. Because good property support is not just about maintenance. It is about knowing your investment is being looked after properly, even when you are not there to see it yourself.</p>
+            </div>
+
+            </div>
+        </section>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2 class="cta-title">Let’s Talk About Your Property</h2>
+                <p class="cta-text">Whether you own one property or an expanding portfolio, EverNorth is ready to help you protect, improve, and elevate your investment with confidence.</p>
+                <div class="cta-buttons">
+                    <a href="#get-started" class="btn-primary">Book a Free Consultation</a>
+                    <a href="#contact" class="btn-secondary">Explore Our Services</a>
+                </div>
+                <p class="cta-last">Serving property owners across Canada, including NRI and overseas investors.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="./images/Footer.png" alt="Footer">
+    </footer>
+</body>
+</html>
